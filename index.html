@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-</head>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script> </head>
 <body>
 
     <header class="main-header">
@@ -17,31 +17,107 @@
         </div>
         <nav class="main-nav">
             <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#">Services</a></li>
-                <li><a href="#">Our Doctors</a></li>
-                <li><a href="#">Contact</a></li>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#doctors">Our Doctors</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
-        <section class="hero-section">
+        <section id="home" class="hero-section">
             <div class="hero-content">
                 <h1>Healthcare That Sees You.</h1>
                 <p>
                     At St. Rebecca, we blend advanced family medicine with personalized, 
                     human-centered care to focus on your lifelong well-being.
                 </p>
-                <a href="#" class="cta-button">Schedule Your Consultation</a>
+                <a href="#contact" class="cta-button">Schedule Your Consultation</a>
             </div>
         </section>
 
-        <section class="info-section">
-            <h2>A New Standard in Patient Care</h2>
-            <p>
-                This section would introduce the hospital's unique approach, values, and commitment to the community.
-            </p>
+        <section id="about" class="content-section">
+            <div class="container two-column">
+                <div class="column-text">
+                    <h2>Pioneering Patient-Centric Care in Asaba</h2>
+                    <p>St. Rebecca Specialist Hospital was founded on a simple principle: healthcare should be as compassionate as it is clinically excellent. We are dedicated to providing comprehensive family medicine, creating lasting relationships with our patients and guiding them through every stage of their health journey.</p>
+                    <p>Our modern facility and patient-first philosophy ensure you receive the highest standard of care in a comfortable and welcoming environment.</p>
+                </div>
+                <div class="column-image">
+                    <img src="https://images.pexels.com/photos/263402/pexels-photo-263402.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Modern and clean hospital interior">
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="content-section alt-bg">
+            <div class="container">
+                <h2 class="section-title">Our Core Services</h2>
+                <p class="section-subtitle">Comprehensive care for you and your entire family.</p>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <h3>General Check-ups</h3>
+                        <p>Routine health assessments and preventive screenings to keep you in optimal health.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Pediatric Care</h3>
+                        <p>Compassionate and specialized medical care for infants, children, and adolescents.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Chronic Disease Management</h3>
+                        <p>Personalized plans for managing conditions like diabetes, hypertension, and asthma.</p>
+                    </div>
+                     <div class="service-card">
+                        <h3>Preventive Medicine</h3>
+                        <p>Guidance on vaccinations, lifestyle, and nutrition to prevent future health issues.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="doctors" class="content-section">
+             <div class="container">
+                <h2 class="section-title">Meet Our Specialists</h2>
+                <p class="section-subtitle">The dedicated and experienced team at the heart of our hospital.</p>
+                <div class="doctors-grid">
+                    <div class="doctor-card">
+                        <img src="https://images.pexels.com/photos/5215024/pexels-photo-5215024.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Portrait of Dr. Adaobi Okoro">
+                        <h3>Dr. Adaobi Okoro</h3>
+                        <span>Lead, Family Medicine</span>
+                    </div>
+                    <div class="doctor-card">
+                        <img src="https://images.pexels.com/photos/5452293/pexels-photo-5452293.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Portrait of Dr. Chinedu Eze">
+                        <h3>Dr. Chinedu Eze</h3>
+                        <span>Pediatric Specialist</span>
+                    </div>
+                    <div class="doctor-card">
+                        <img src="https://images.pexels.com/photos/8460157/pexels-photo-8460157.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Portrait of Dr. Funke Adebayo">
+                        <h3>Dr. Funke Adebayo</h3>
+                        <span>Internal Medicine</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="contact" class="content-section alt-bg">
+            <div class="container two-column">
+                <div class="column-text">
+                    <h2>Get In Touch</h2>
+                    <p>Ready to schedule a consultation or have a question for our team? Reach out to us. We're here to help.</p>
+                    <p><strong>Address:</strong> 123 Healthway Drive, Asaba, Delta State</p>
+                    <p><strong>Phone:</strong> (035) 422-880 (Placeholder)</p>
+                    <p><strong>Email:</strong> info@strebeccahospital.com (Proposed)</p>
+                </div>
+                <div class="column-form">
+                    <form>
+                        <input type="text" name="name" placeholder="Your Name" required>
+                        <input type="email" name="email" placeholder="Your Email" required>
+                        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                        <button type="submit" class="cta-button">Send Message</button>
+                    </form>
+                </div>
+            </div>
         </section>
     </main>
 
